@@ -10,35 +10,35 @@ If you only want to get a notification when you proc a boost and not every time 
 
 Item Progress  
 **NOTE**: Change 1000 or 20.00% to your desired number. When using multiple materials at once you add multiple lines.
-* Item Progress: 1000
-* Item Progress: 1001
-* Item Progress: 1002
-* Item Progress: .* (20.00%)
-* Item Progress: .* (20.01%)
-* Item Progress: .* (20.02%)
+* `Item Progress: 1000`
+* `Item Progress: 1001`
+* `Item Progress: 1002`
+* `Item Progress: .* (20.00%)`
+* `Item Progress: .* (20.01%)`
+* `Item Progress: .* (20.02%)`
 
 Cry Boosts
-* \\% Battle Experience Boost
-* \\% Resource Boost
-* \\% Gold Boost
-* \\% Drop Boost
-* \\Maximum Stamina
-* \\% Stat Drop Boost
+* `\\% Battle Experience Boost`
+* `\\% Resource Boost`
+* `\\% Gold Boost`
+* `\\% Drop Boost`
+* `\\Maximum Stamina`
+* `\\% Stat Drop Boost`
 
 Plat Boosts
-* \\% Mining Boost
-* \\% Fishing Boost
-* \\% Woodcutting Boost
-* \\% Stonecutting Boost
-* \\% Crafting Boost
-* \\% Carving Boost
-* \\% Healing Boost
-* \\% Counter Attack Damage
-* \\% Toughness
-* \\% Critical Hit Damage
-* \\% Critical Hit Chance
-* \\% Multistrike Chance
+* `\\% Mining Boost`
+* `\\% Fishing Boost`
+* `\\% Woodcutting Boost`
+* `\\% Stonecutting Boost`
+* `\\% Crafting Boost`
+* `\\% Carving Boost`
+* `\\% Healing Boost`
+* `\\% Counter Attack Damage`
+* `\\% Toughness`
+* `\\% Critical Hit Damage`
+* `\\% Critical Hit Chance`
+* `\\% Multistrike Chance`
 
 Certain amount of boost example
-* \\0.08% Mining Boost
-* \\1% Battle Experience Boost
+* `\\0.08% Mining Boost`
+* `\\1% Battle Experience Boost`
