@@ -17,9 +17,11 @@ Fame notifications in chat (Daily action milestones for fame hunting and Stamina
 Event mentions notifications (Boss kills and TS)! Change sliced to your kind of weapon.  
 * `"Username" sliced at Boss`
 * `With the .* from "Username"!`
+* `Boss "Boss Number" joins the fray!`
 
 Global Chat notifications
 * `"Username" has leveled house items`
 * `"Username" found`
 * `"Username" has earned`
 * `"Username" has completed`
+* `GLOBAL.*"Username"`
