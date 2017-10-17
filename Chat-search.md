@@ -5,7 +5,7 @@ Chat search will search through the main chat window for any text that displays.
 Notifies anytime the user is mentioned by @Username
 * `@"Username"`
 
-Wires and Market notifications(Every res or item you sold on the market)
+Wires and Market notifications (Every res or item you sold on the market)
 * `[Market] .* purchased`  
 * `Sent .* to you.`
 * `Wired .* to you.`
