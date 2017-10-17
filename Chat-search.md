@@ -1,4 +1,25 @@
+# Chat search
 Chat search will search through the main chat window for any text that displays. Values are case insensitive, and [regular expressions](https://en.wikipedia.org/wiki/Regular_expression) are supported
 
-# Example Usages
-* `@(username)` - Where (username) is the player's name. Notifies anytime the user is mentioned by @Username
+# Example Usages  
+Notifies anytime the user is mentioned by @Username
+* `@"Username"`
+
+Wires and Market notifications(Every res or item you sold on the market)
+* `[Market] .* purchased`  
+* `Sent .* to you.`
+* `Wired .* to you.`
+
+Fame notifications in chat (Daily action milestones for fame hunting and Stamina)
+* `You have completed .* today`
+* `You have replenished .* total stamina`
+
+Event mentions notifications (Boss kills and TS)! Change sliced to your kind of weapon.  
+* `"Username" sliced at Boss`
+* `With the .* from "Username"!`
+
+Global Chat notifications
+* `"Username" has leveled house items`
+* `"Username" found`
+* `"Username" has earned`
+* `"Username" has completed`
