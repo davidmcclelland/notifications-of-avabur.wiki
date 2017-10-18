@@ -13,9 +13,9 @@ Item Progress (These are not working ATM)
 * `Item Progress: 1000`
 * `Item Progress: 1001`
 * `Item Progress: 1002`
-* `Item Progress: .* (20.00%)`
-* `Item Progress: .* (20.01%)`
-* `Item Progress: .* (20.02%)`
+* `Item Progress.*\(20.00%\)`
+* `Item Progress.*\(20.01%\)`
+* `Item Progress.*\(20.02%\)`
 
 Cry Boosts
 * `\\% Battle Experience Boost`
