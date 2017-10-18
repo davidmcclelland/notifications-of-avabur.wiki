@@ -8,7 +8,7 @@ If you only want to get a notification when you proc a boost and not every time 
 
 # Example Usages for ReRolling Gear
 
-Item Progress (These are not working ATM)
+Item Progress
 **NOTE**: Change 1000 or 20.00% to your desired number. When using multiple materials at once you add multiple lines.
 * `Item Progress: 1000`
 * `Item Progress: 1001`
