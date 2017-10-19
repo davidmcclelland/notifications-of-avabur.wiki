@@ -9,17 +9,21 @@ If you only want to get a notification when you proc a boost and not every time 
 # Example Usages for ReRolling Gear
 
 Item Progress
-**NOTE**: Change 1000 or 20.00% to your desired number. When using multiple materials at once you add multiple lines.
+**NOTE**: Change 1000 or 20\.00% to your desired number. When using multiple materials at once you add multiple lines.
 * `Item Progress: 1000`
 * `Item Progress: 1001`
 * `Item Progress: 1002`
-* `Item Progress.*\(20.00%\)`
-* `Item Progress.*\(20.01%\)`
-* `Item Progress.*\(20.02%\)`
+* `Item Progress.*\(20\.00%\)`
+* `Item Progress.*\(20\.01%\)`
+* `Item Progress.*\(20\.02%\)`
 > To deal with percentages that might be skipped you can use a single line with one of the following
-* `Item Progress.*\(1.0[01]%\)` - if you want notifications on both 1.00% and 1.01%
-* `Item Progress.*\(1.0[0-5]%\)` - if you want notifications on all numbers between 1.00% and 1.05%
-* `Item Progress.*\(1.0[035]%\)` - if you want notifications on all the following numbers: 1.00%, 1.03%, and 1.05%, but not those in between
+* `Item Progress.*\(1\.0[01]%\)` - if you want notifications on both 1.00% and 1.01%
+* `Item Progress.*\(1\.0[0-5]%\)` - if you want notifications on all numbers between 1.00% and 1.05%
+* `Item Progress.*\(1\.0[035]%\)` - if you want notifications on all the following numbers: 1.00%, 1.03%, and 1.05%, but not those in between
+> You can shorten the above examples if you want, result will be the same. The only reason % is needed at the end is so it doesn't match anything from crafting gains
+* `1\.0[01]%` - if you want notifications on both 1.00% and 1.01%
+* `1\.0[0-5]%` - if you want notifications on all numbers between 1.00% and 1.05%
+* `1\.0[035]%` - if you want notifications on all the following numbers: 1.00%, 1.03%, and 1.05%, but not those in between
 
 Cry Boosts
 * `% Battle Experience Boost`
