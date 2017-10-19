@@ -22,27 +22,27 @@ Item Progress
 * `Item Progress.*\(1.0[035]%\)` - if you want notifications on all the following numbers: 1.00%, 1.03%, and 1.05%, but not those in between
 
 Cry Boosts
-* `\\% Battle Experience Boost`
-* `\\% Resource Boost`
-* `\\% Gold Boost`
-* `\\% Drop Boost`
-* `\\Maximum Stamina`
-* `\\% Stat Drop Boost`
+* `% Battle Experience Boost`
+* `% Resource Boost`
+* `% Gold Boost`
+* `% Drop Boost`
+* `Maximum Stamina`
+* `% Stat Drop Boost`
 
 Plat Boosts
-* `\\% Mining Boost`
-* `\\% Fishing Boost`
-* `\\% Woodcutting Boost`
-* `\\% Stonecutting Boost`
-* `\\% Crafting Boost`
-* `\\% Carving Boost`
-* `\\% Healing Boost`
-* `\\% Counter Attack Damage`
-* `\\% Toughness`
-* `\\% Critical Hit Damage`
-* `\\% Critical Hit Chance`
-* `\\% Multistrike Chance`
+* `% Mining Boost`
+* `% Fishing Boost`
+* `% Woodcutting Boost`
+* `% Stonecutting Boost`
+* `% Crafting Boost`
+* `% Carving Boost`
+* `% Healing Boost`
+* `% Counter Attack Damage`
+* `% Toughness`
+* `% Critical Hit Damage`
+* `% Critical Hit Chance`
+* `% Multistrike Chance`
 
 Certain amount of boost example
-* `\\0.08% Mining Boost`
-* `\\1% Battle Experience Boost`
+* `0.08% Mining Boost`
+* `1% Battle Experience Boost`
