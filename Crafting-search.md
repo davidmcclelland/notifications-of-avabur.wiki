@@ -16,6 +16,10 @@ Item Progress
 * `Item Progress.*\(20.00%\)`
 * `Item Progress.*\(20.01%\)`
 * `Item Progress.*\(20.02%\)`
+> To deal with percentages that might be skipped you can use a single line with one of the following
+* `Item Progress.*\(1.0[01]%\)` - if you want notifications on both 1.00% and 1.01%
+* `Item Progress.*\(1.0[0-5]%\)` - if you want notifications on all numbers between 1.00% and 1.05%
+* `Item Progress.*\(1.0[035]%\)` - if you want notifications on all the following numbers: 1.00%, 1.03%, and 1.05%, but not those in between
 
 Cry Boosts
 * `\\% Battle Experience Boost`
