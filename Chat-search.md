@@ -6,9 +6,9 @@ Notifies anytime the user is mentioned by @Username
 * `@"Username"`
 
 Wires and Market notifications (Every res or item you sold on the market)
-* `[Market] .* purchased`  
-* `Sent .* to you.`
-* `Wired .* to you.`
+* `\[Market\] .* purchased`
+* `Sent .* to you`
+* `Wired .* to you`
 
 Fame notifications in chat (Daily action milestones for fame hunting and Stamina)
 * `You have completed .* today`
