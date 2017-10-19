@@ -11,6 +11,7 @@ Wires and Market notifications (Every res or item you sold on the market)
 * `Wired .* to you`
 
 Fame notifications in chat (Daily action milestones for fame hunting and Stamina)
+* `You .* earning .* fame`
 * `You have completed .* today`
 * `You have replenished .* total stamina`
 
