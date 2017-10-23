@@ -15,8 +15,8 @@ Fame notifications in chat (Daily action milestones for fame hunting and Stamina
 * `You have completed .* today`
 * `You have replenished .* total stamina`
 
-Event mentions notifications (Boss kills and TS)! Change sliced to your kind of weapon.  
-* `"Username" sliced at Boss`
+Event mentions notifications (Boss kills and TS)!
+* `"Username" .* Boss .* dealing`
 * `With the .* from "Username"!`
 * `Boss "Boss Number" joins the fray!`
 
