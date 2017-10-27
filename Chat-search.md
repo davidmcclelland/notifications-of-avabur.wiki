@@ -12,6 +12,7 @@ Wires and Market notifications (Every res or item you sold on the market)
 
 Fame notifications in chat (Daily action milestones for fame hunting and Stamina)
 * `You .* earning .* fame`
+* `^\[\d\d:\d\d:\d\d\] You.*earning.*fame` - this one doesn't notify when someone pastes their own fame text on chat
 * `You have completed .* today`
 * `You have replenished .* total stamina`
 
