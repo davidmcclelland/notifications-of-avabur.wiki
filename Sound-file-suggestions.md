@@ -1,4 +1,3 @@
-# Sound file suggestions
 You can set up any sound file you want for each kind of notification. Here are some suggestions.
 
 ## Fatigue
