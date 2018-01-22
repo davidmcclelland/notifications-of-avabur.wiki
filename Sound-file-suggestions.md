@@ -37,6 +37,7 @@ You can set up any sound file you want for each kind of notification. Here are s
 
 ## Event 5 Minutes Remaining
 * Super Mario Bros. - Time left warning (`https://www.dropbox.com/s/pxkasxml6sk5llr/SMB_Warning.wav?dl=1`)
+* Metal Gear Solid - Discovered warning
 
 ## Event 5 Minutes Remaining
 * Megaman X - Death  (`https://www.dropbox.com/s/2h8njrdod2ysx3o/MMX_Death.wav?dl=1`)
