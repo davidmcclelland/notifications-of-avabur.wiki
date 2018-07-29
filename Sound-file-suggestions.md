@@ -41,7 +41,7 @@ You can set up any sound file you want for each kind of notification. Here are s
 * Metal Gear Solid - Discovered warning
 
 ## Event End
-* Final Fantasy - Battle complete fanfare
+* Final Fantasy VII - Victory fanfare (https://www.dropbox.com/s/1bsmh4mv3x8m1na/ff7_fanfare.mp3?dl=0)
 
 ## Event Weakened
 * Megaman X - Death  (https://www.dropbox.com/s/0ocykfjk1hox42f/MMX_Death.wav?dl=1)
