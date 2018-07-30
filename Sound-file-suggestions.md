@@ -27,10 +27,10 @@ You can set up any sound file you want for each kind of notification. Here are s
 ## Event 5 Minute Countdown
 * Age of Empires 2 - Town bell (https://www.dropbox.com/s/m9gs8cfpb4etqc6/AOE2_TownBell.wav?dl=1)
 
-## Event 30 Second Countdown
+## Event 30 Second Countdown (15.5 minutes remaining)
 * World of Warcraft - Ready check (https://www.dropbox.com/s/ie9ojyovhd6w4gl/WOW_ReadyCheck.ogg?dl=1)
 
-## Event Starting
+## Event Starting (15 minutes remaining)
 * Age of Empires - Attack warning (https://www.dropbox.com/s/z295tztajf0uomz/AOE_AttackWarning.wav?dl=1)
 
 ## Event 10 Minutes Remaining
